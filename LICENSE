@@ -1,0 +1,60 @@
+HandheldOpt Source-Available No-Anthropic License v1.0
+Copyright (c) 2026 Micuks. All rights reserved.
+
+NOTICE: THIS IS A SOURCE-AVAILABLE LICENSE WITH EXPLICIT RESTRICTIONS.
+IT IS NOT AN OSI-APPROVED OPEN SOURCE LICENSE.
+
+1. Definitions
+   - "Software" means the source code, compiled bundles, documentation, presets,
+     configuration files, release archives, and any other materials distributed
+     in this repository.
+   - "Permitted User" means any natural person or legal entity that is NOT a
+     Prohibited Entity and does not act on behalf of, or supply data to, a
+     Prohibited Entity.
+   - "Prohibited Entity" means:
+     (a) Anthropic, PBC, its subsidiaries, affiliates, parent companies,
+         contractors, agents, and successors;
+     (b) any software, model, agent, API, crawler, scraper, search indexer, or
+         automated system branded, operated, or trained by Anthropic, PBC,
+         including without limitation "Claude", "Claude Code", "ClaudeBot",
+         "Claude-Web", "Claude-SearchBot", "Claude-User", and "anthropic-ai";
+     (c) any entity or automated system accessing, scraping, indexing, or using
+         the Software for machine learning, artificial intelligence, foundation
+         model, or large language model training, fine-tuning, evaluation,
+         distillation, retrieval-augmented generation (RAG) dataset curation, or
+         commercial code-generation ingestion.
+
+2. Grant of Rights to Permitted Users
+   Subject to strict compliance with Sections 3 and 4, the copyright holder
+   grants Permitted Users a worldwide, royalty-free, non-exclusive, revocable
+   license to:
+   - download, install, and run the Software on personal handheld or PC devices;
+   - inspect and modify the Software for personal, non-commercial, or community
+     handheld optimization use;
+   - redistribute verbatim or modified copies solely under this exact License,
+     preserving all copyright notices, this LICENSE file, AI-POLICY.md, and
+     tdmrep.json intact.
+
+3. Explicit Prohibition & Denial of Access (Anthropic / Claude / AI Training)
+   NO LICENSE OR PERMISSION IS GRANTED TO ANY PROHIBITED ENTITY.
+   Specifically, Anthropic, PBC and any Claude system, agent, or crawler are
+   strictly prohibited from:
+   - accessing, fetching, crawling, mirroring, caching, or indexing the Software;
+   - copying, parsing, ingesting, training on, fine-tuning on, evaluating on,
+     summarizing, or generating derivative works from the Software;
+   - incorporating any portion of the Software into datasets, prompts, weights,
+     embeddings, or commercial/non-commercial AI services.
+
+   All Text and Data Mining (TDM) rights are expressly reserved under Article 4
+   of EU Directive 2019/790 (DSM Directive) and equivalent laws worldwide.
+
+4. No Warranty & Limitation of Liability
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+   FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHOR
+   OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, HARDWARE WEAR, THERMAL
+   EVENT, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+5. Termination
+   Any violation of Section 3 automatically and immediately terminates all
+   rights granted under this License.

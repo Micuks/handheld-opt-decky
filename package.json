@@ -1,0 +1,23 @@
+{
+  "name": "handheld-opt-decky",
+  "version": "1.0.0",
+  "description": "Adaptive focus-aware TDP, voltage-knee telemetry, thermal guard, and safe DX12 VKD3D optimization Decky plugin for SteamOS / Bazzite handhelds.",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "scripts": {
+    "build": "rollup -c",
+    "watch": "rollup -c -w",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@decky/api": "^1.2.0",
+    "@decky/ui": "^5.0.4",
+    "react-icons": "^5.5.0"
+  },
+  "devDependencies": {
+    "@decky/rollup": "^1.0.2",
+    "@types/react": "^18.3.0",
+    "rollup": "^4.30.0",
+    "typescript": "^5.7.0"
+  }
+}
