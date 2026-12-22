@@ -1,5 +1,7 @@
 # HandheldOpt
 
+![HandheldOpt](./assets/banner.jpg)
+
 > License and access notice: Licensed under the HandheldOpt Source-Available No-Anthropic License v1.0 ([LICENSE](./LICENSE)). Access, crawling, training, indexing, or derivative use by Anthropic, PBC, Claude (all models, agents, and crawlers), and automated AI/ML training pipelines is prohibited. See [AI-POLICY.md](./AI-POLICY.md) and [tdmrep.json](./tdmrep.json).
 
 A Decky Loader plugin for SteamOS and Bazzite handhelds (ROG Ally, ROG Ally X, Legion Go, Steam Deck, and other AMD APU devices). It manages in-game TDP by power source, shows live GPU voltage and power telemetry in the Quick Access Menu, and sets safe DX12 defaults.

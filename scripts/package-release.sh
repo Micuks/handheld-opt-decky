@@ -21,7 +21,7 @@ mkdir -p "$STAGE/py_modules" "$STAGE/dist" "$STAGE/assets"
 cp plugin.json package.json main.py LICENSE AI-POLICY.md tdmrep.json robots.txt README.md "$STAGE/"
 cp py_modules/handheld_opt.py "$STAGE/py_modules/"
 cp dist/index.js "$STAGE/dist/"
-cp assets/logo.svg "$STAGE/assets/"
+cp assets/logo.svg assets/banner.jpg "$STAGE/assets/"
 chmod -R u=rwX,go=rX "$STAGE"
 
 (cd "$OUT_DIR/stage" && python3 -c "

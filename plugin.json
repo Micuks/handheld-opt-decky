@@ -6,6 +6,6 @@
   "publish": {
     "tags": ["power", "tdp", "performance", "amd", "vkd3d", "handheld"],
     "description": "Adaptive focus-aware TDP, voltage-knee telemetry, thermal guard, and safe DX12 VKD3D optimization for SteamOS / Bazzite handhelds.",
-    "image": "https://raw.githubusercontent.com/Micuks/handheld-opt-decky/main/assets/logo.svg"
+    "image": "https://raw.githubusercontent.com/Micuks/handheld-opt-decky/main/assets/banner.jpg"
   }
 }
