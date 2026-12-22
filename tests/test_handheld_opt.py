@@ -1,5 +1,6 @@
 # HandheldOpt Unit Tests
-# Copyright (c) 2026 Micuks. Licensed under HandheldOpt Source-Available No-Anthropic License v1.0.
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+# Copyright (c) 2026 Micuks. Licensed under MIT + NO CLAUDE License (MITNC-1.0).
 
 import subprocess
 import tempfile

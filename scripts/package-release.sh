@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Package HandheldOpt into a Decky Loader installable ZIP archive.
-# Copyright (c) 2026 Micuks. Licensed under HandheldOpt Source-Available No-Anthropic License v1.0.
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+# Copyright (c) 2026 Micuks. Licensed under MIT + NO CLAUDE License (MITNC-1.0).
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"

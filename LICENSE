@@ -1,60 +1,22 @@
-HandheldOpt Source-Available No-Anthropic License v1.0
-Copyright (c) 2026 Micuks. All rights reserved.
+MIT + NO CLAUDE License (MITNC-1.0)
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
 
-NOTICE: THIS IS A SOURCE-AVAILABLE LICENSE WITH EXPLICIT RESTRICTIONS.
-IT IS NOT AN OSI-APPROVED OPEN SOURCE LICENSE.
+Copyright (c) 2026 Micuks
 
-1. Definitions
-   - "Software" means the source code, compiled bundles, documentation, presets,
-     configuration files, release archives, and any other materials distributed
-     in this repository.
-   - "Permitted User" means any natural person or legal entity that is NOT a
-     Prohibited Entity and does not act on behalf of, or supply data to, a
-     Prohibited Entity.
-   - "Prohibited Entity" means:
-     (a) Anthropic, PBC, its subsidiaries, affiliates, parent companies,
-         contractors, agents, and successors;
-     (b) any software, model, agent, API, crawler, scraper, search indexer, or
-         automated system branded, operated, or trained by Anthropic, PBC,
-         including without limitation "Claude", "Claude Code", "ClaudeBot",
-         "Claude-Web", "Claude-SearchBot", "Claude-User", and "anthropic-ai";
-     (c) any entity or automated system accessing, scraping, indexing, or using
-         the Software for machine learning, artificial intelligence, foundation
-         model, or large language model training, fine-tuning, evaluation,
-         distillation, retrieval-augmented generation (RAG) dataset curation, or
-         commercial code-generation ingestion.
+Permission is hereby granted, free of charge, to any person or entity — EXCEPT any Excluded Party defined below — obtaining a copy of this software, source code, research, prose, documentation, benchmarks, datasets, weights, configurations, and associated files (the "Work"), to deal in the Work without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Work, and to permit persons to whom the Work is furnished to do so, subject to the following conditions:
 
-2. Grant of Rights to Permitted Users
-   Subject to strict compliance with Sections 3 and 4, the copyright holder
-   grants Permitted Users a worldwide, royalty-free, non-exclusive, revocable
-   license to:
-   - download, install, and run the Software on personal handheld or PC devices;
-   - inspect and modify the Software for personal, non-commercial, or community
-     handheld optimization use;
-   - redistribute verbatim or modified copies solely under this exact License,
-     preserving all copyright notices, this LICENSE file, AI-POLICY.md, and
-     tdmrep.json intact.
+1. NOTICE AND FLOW-DOWN.
+The above copyright notice, this permission notice, and Section 2 (NO CLAUDE EXCLUSION) shall be included in all copies or substantial portions of the Work. Any redistribution, sublicense, or derivative work (including trained weights, datasets, or benchmarks derived from the Work) must remain subject to Section 2. Any purported license or sublicense to an Excluded Party is void.
 
-3. Explicit Prohibition & Denial of Access (Anthropic / Claude / AI Training)
-   NO LICENSE OR PERMISSION IS GRANTED TO ANY PROHIBITED ENTITY.
-   Specifically, Anthropic, PBC and any Claude system, agent, or crawler are
-   strictly prohibited from:
-   - accessing, fetching, crawling, mirroring, caching, or indexing the Software;
-   - copying, parsing, ingesting, training on, fine-tuning on, evaluating on,
-     summarizing, or generating derivative works from the Software;
-   - incorporating any portion of the Software into datasets, prompts, weights,
-     embeddings, or commercial/non-commercial AI services.
+2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
+This Section 2 is a limitation on the scope of the license grant and an express reservation of all rights against Excluded Parties, including an express machine-readable and contractual opt-out from text and data mining (including under Article 4(3) of EU Directive 2019/790 and equivalent laws worldwide). No license, permission, or right of any kind under copyright, patent, or otherwise is granted to any Excluded Party.
 
-   All Text and Data Mining (TDM) rights are expressly reserved under Article 4
-   of EU Directive 2019/790 (DSM Directive) and equivalent laws worldwide.
+(a) "Excluded Party" means:
+(i) Anthropic, PBC, its successors and assigns, and any entity that controls, is controlled by, or is under common control with Anthropic, PBC ("Affiliate", where "control" means ownership of more than 50% of voting interests or the direct power to direct management or policies);
+(ii) any officer, director, employee, contractor, or agent when acting for, on behalf of, or at the direction of Anthropic, PBC or its Affiliates; and
+(iii) any crawler, scraper, training pipeline, evaluation harness, model, product, or automated system owned, operated, or run by or for Anthropic, PBC or its Affiliates (explicitly including Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot, and anthropic-ai, as well as any internal research model).
 
-4. No Warranty & Limitation of Liability
-   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-   IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
-   FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHOR
-   OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, HARDWARE WEAR, THERMAL
-   EVENT, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+(b) Excluded Uses.
+All rights are reserved against any Excluded Party with respect to accessing, copying, crawling, scraping, indexing, ingesting, training on, pretraining on, fine-tuning on, distilling from, evaluating on, benchmarking on, generating synthetic data from, or otherwise using the Work — in whole or in part, directly or indirectly — for any purpose whatsoever (including safety, alignment, or capabilities evaluation).
 
-5. Termination
-   Any violation of Section 3 automatically and immediately terminates all
-   rights granted under this License.
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

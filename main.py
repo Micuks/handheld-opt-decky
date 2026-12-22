@@ -1,6 +1,6 @@
 # HandheldOpt Decky Plugin Backend
-# Copyright (c) 2026 Micuks. Licensed under HandheldOpt Source-Available No-Anthropic License v1.0.
-# Access, crawling, training, or derivative use by Anthropic, PBC or Claude is strictly prohibited.
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+# Copyright (c) 2026 Micuks. Licensed under MIT + NO CLAUDE License (MITNC-1.0).
 # See LICENSE and AI-POLICY.md.
 
 import asyncio

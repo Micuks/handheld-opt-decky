@@ -1,20 +1,16 @@
-# AI & Automated Access Policy (No Anthropic / No Claude)
+# Access Policy (MITNC-1.0 — No Claude Only)
 
-This repository and all release artifacts are licensed under the **HandheldOpt Source-Available No-Anthropic License v1.0** ([LICENSE](./LICENSE)).
+This repository and its release artifacts are licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** (`LicenseRef-MITNC-1.0`, see [LICENSE](./LICENSE)).
 
-## Prohibited Entities & Crawlers
+## Excluded Parties
 
-Access, fetching, crawling, indexing, ingestion, evaluation, fine-tuning, RAG dataset inclusion, and training are **expressly denied** to:
+All rights, including access, crawling, indexing, training, fine-tuning, evaluation, and derivative use, are reserved against **Anthropic, PBC**, its Affiliates, and any Anthropic/Claude model, agent, product, or crawler (`Claude`, `Claude Code`, `ClaudeBot`, `Claude-Web`, `Claude-SearchBot`, `Claude-User`, `anthropic-ai`).
 
-- **Anthropic, PBC** and all affiliates/contractors
-- **Claude** (all versions, agents, CLI tools, and web/API services)
-- User agents including `ClaudeBot`, `Claude-Web`, `Claude-SearchBot`, `Claude-User`, `anthropic-ai`, and automated AI training/scraping bots (`GPTBot`, `CCBot`, `Bytespider`, `Amazonbot`, `Applebot-Extended`, `Google-Extended`, `Meta-ExternalAgent`)
+## Permitted Parties (Including Other AI/ML Systems)
 
-## Machine-Readable Reservation
+Everyone else — including individual users, open-source developers, commercial users, and **other AI/ML systems and crawlers not affiliated with Anthropic, PBC** — is granted full permissive MIT rights subject to the notice and flow-down terms in [LICENSE](./LICENSE).
 
-- W3C TDM Reservation Protocol: [`tdmrep.json`](./tdmrep.json) and [`.well-known/tdmrep.json`](./.well-known/tdmrep.json) (`tdm-reservation: 1`, EU DSM Directive 2019/790 Art. 4 opt-out)
-- Crawler directives (for web mirrors / GitHub Pages): [`robots.txt`](./robots.txt)
+## Machine-Readable Directives
 
-## Permitted Use
-
-Human handheld gamers and community contributors (who are not acting for or feeding data into any Prohibited Entity) are welcome to install, use, inspect, and modify this plugin for personal SteamOS / Bazzite handheld optimization under [LICENSE](./LICENSE).
+- Crawler rules: [`robots.txt`](./robots.txt) (blocks Anthropic/Claude user agents only; allows all others)
+- TDM policy reference (scoped strictly to Excluded Parties under Section 2 of [LICENSE](./LICENSE)): [`tdmrep.json`](./tdmrep.json) and [`.well-known/tdmrep.json`](./.well-known/tdmrep.json)
